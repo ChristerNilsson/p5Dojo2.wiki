@@ -3,13 +3,14 @@
 button 'Click me!', (event) => console.log 'Click!'
 input (event) => console.log event.target.value
 ```
+Sometimes there is helpful information in the console.
 
 * [Counter](https://christernilsson.github.io/p5Dojo2/ID_Counter)
 * [Square](https://christernilsson.github.io/p5Dojo2/ID_Square)
 * [Moire](https://christernilsson.github.io/p5Dojo2/ID_Moire)
 * [RandomDice](https://christernilsson.github.io/p5Dojo2/ID_RandomDice)
 * [Girlang](https://christernilsson.github.io/p5Dojo2/ID_Girlang)
-* [GUI](https://christernilsson.github.io/p5Dojo2/ID_GUI) (Use console to see data)
+* [GUI](https://christernilsson.github.io/p5Dojo2/ID_GUI)
 ***
 * [Stopwatch](https://christernilsson.github.io/p5Dojo2/ID_Stopwatch)
 * [OlympicRingPrep](https://christernilsson.github.io/p5Dojo2/ID_OlympicRingPrep)

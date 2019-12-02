@@ -11,7 +11,7 @@
 * [Braid](https://christernilsson.github.io/p5Dojo2/ID_Braid)
 * [DavidStar](https://christernilsson.github.io/p5Dojo2/ID_DavidStar)
 * [Korg](https://christernilsson.github.io/p5Dojo2/ID_Korg)
-* [Korsord](https://christernilsson.github.io/p5Dojo2/ID_Korsord)
+* [Korsord](https://christernilsson.github.io/p5Dojo2/ID_Korsord) ([Dictionary](https://raw.githubusercontent.com/ChristerNilsson/p5Dojo2/master/ID_Korsord/ord4-9.js))
 * DifferenceEngine ID_DifferenceEngine
 * RecurrenceEngine : ID_RecurrenceEngine
 * OlympicRings : ID_OlympicRings

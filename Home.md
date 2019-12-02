@@ -1,7 +1,7 @@
 ### New functions:
 ```code
-button prompt, handler
-input handler
+button 'Click me!', (event) => console.log 'Click!'
+input (event) => console.log event.target.value
 ```
 
 * [Counter](https://christernilsson.github.io/p5Dojo2/ID_Counter)

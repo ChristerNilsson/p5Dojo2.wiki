@@ -1,5 +1,5 @@
 ### New functions:
-```javascript
+```code:javascript
 button prompt, handler
 input handler
 ```

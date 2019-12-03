@@ -1,6 +1,6 @@
 * Install Visual Studio [Code](https://code.visualstudio.com/download)
 * Install [node.js](https://nodejs.org/en/download/)
-* npm i [coffeescript](https://www.npmjs.com/package/coffeescript)
+* npm install [coffeescript](https://www.npmjs.com/package/coffeescript)
 * Add Extension `Run on Save` by emeraldwalk.
   * Add this configuration to `Run on Save`:
 ```

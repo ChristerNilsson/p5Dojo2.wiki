@@ -4,7 +4,7 @@ button 'Click me!', (event) => console.log 'Click!'
 input (event) => console.log event.target.value
 ```
 Sometimes there is helpful information in the console.
-
+***
 * [Counter](https://christernilsson.github.io/p5Dojo2/ID_Counter)
 * [Square](https://christernilsson.github.io/p5Dojo2/ID_Square)
 * [Moire](https://christernilsson.github.io/p5Dojo2/ID_Moire)

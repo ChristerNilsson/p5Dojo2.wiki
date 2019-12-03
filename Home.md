@@ -20,7 +20,7 @@ Sometimes there is helpful information in the console.
 * [Korg](https://christernilsson.github.io/p5Dojo2/ID_Korg)
 * [Korsord](https://christernilsson.github.io/p5Dojo2/ID_Korsord) ([Dictionary](https://raw.githubusercontent.com/ChristerNilsson/p5Dojo2/master/ID_Korsord/ord4-9.js))
 * [DifferenceEngine](https://christernilsson.github.io/p5Dojo2/ID_DifferenceEngine) (noCanvas())
-* RecurrenceEngine : ID_RecurrenceEngine
+* [RecurrenceEngine](https://christernilsson.github.io/p5Dojo2/ID_RecurrenceEngine) (noCanvas())
 * OlympicRings : ID_OlympicRings
 * Alphanumeric : ID_Alphanumeric
 ***

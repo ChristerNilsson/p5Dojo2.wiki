@@ -1,0 +1,16 @@
+* Install Visual Studio [Code](https://code.visualstudio.com/download)
+* Install [node.js](https://nodejs.org/en/download/)
+* npm i [coffeescript](https://www.npmjs.com/package/coffeescript)
+* Add Extension `Run on Save` by emeraldwalk.
+  * Add this configuration to `Run on Save`:
+```
+"emeraldwalk.runonsave": {
+	"autoClearConsole":true,
+	"commands": [
+		{"match": "\\.coffee$", "cmd":  "cd ${workspaceRoot} && coffee.cmd -M -b -o js -c coffee"},
+        ]
+    },
+```
+  * Use `View|Output|Run On Save` to see the result of the transpilation.
+* Add Extension `Live Server`
+* Copy template [project](https://github.com/ChristerNilsson/p5Dojo2/tree/master/ID)

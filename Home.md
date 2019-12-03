@@ -27,10 +27,10 @@ Sometimes there is helpful information in the console.
 * [OlympicRings](https://christernilsson.github.io/p5Dojo2/ID_OlympicRings) 
 * [Alphanumeric](https://christernilsson.github.io/p5Dojo2/ID_Alphanumeric) 
 ***
-* SevenSegment : ID_SevenSegment
-* ColorCube : ID_ColorCube
-* Connect4 : ID_Connect4
-* GuessANumberHex : ID_GuessANumberHex
-* Mandelbrot : ID_Mandelbrot
-* Nian : ID_Nian
+* SevenSegment
+* ColorCube
+* Connect4
+* GuessANumberHex
+* Mandelbrot
+* Nian
 ***

@@ -13,4 +13,7 @@
 ```
   * Use `View|Output|Run On Save` to see the result of the transpilation.
 * Add Extension `Live Server`
-* Copy template [project](https://github.com/ChristerNilsson/p5Dojo2/tree/master/ID)
+* Copy three files from the template [project](https://github.com/ChristerNilsson/p5Dojo2/tree/master/ID)
+  * [index.html](https://github.com/ChristerNilsson/p5Dojo2/blob/master/ID/index.html)
+  * [sketch.coffee](https://github.com/ChristerNilsson/p5Dojo2/blob/master/ID/coffee/sketch.coffee)
+  * [nilsson.coffee](https://github.com/ChristerNilsson/p5Dojo2/blob/master/ID/coffee/nilsson.coffee)

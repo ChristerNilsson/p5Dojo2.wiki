@@ -27,8 +27,8 @@ Sometimes there is helpful information in the console.
 * [OlympicRings](https://christernilsson.github.io/p5Dojo2/ID_OlympicRings) 
 * [Alphanumeric](https://christernilsson.github.io/p5Dojo2/ID_Alphanumeric) 
 ***
-* SevenSegment
-* ColorCube
+* [SevenSegment](https://christernilsson.github.io/p5Dojo2/ID_SevenSegment) 
+* [ColorCube](https://christernilsson.github.io/p5Dojo2/ID_ColorCube) 
 * Connect4
 * GuessANumberHex
 * Mandelbrot

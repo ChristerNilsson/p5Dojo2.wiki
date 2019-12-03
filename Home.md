@@ -25,5 +25,5 @@ Sometimes there is helpful information in the console.
 * [DifferenceEngine](https://christernilsson.github.io/p5Dojo2/ID_DifferenceEngine) (noCanvas())
 * [RecurrenceEngine](https://christernilsson.github.io/p5Dojo2/ID_RecurrenceEngine) (noCanvas())
 * [OlympicRings](https://christernilsson.github.io/p5Dojo2/ID_OlympicRings) 
-* Alphanumeric : ID_Alphanumeric
+* [Alphanumeric](https://christernilsson.github.io/p5Dojo2/ID_Alphanumeric) 
 ***

@@ -32,7 +32,7 @@
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_GameOfLife)  [[Game Of Life]]
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_Snake)  [[Snake]]
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_Braider) [[Braider]] 
-* Reversi
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_Reversi) [[Reversi]] 
 * Nim
 ***
 * MineSweeper

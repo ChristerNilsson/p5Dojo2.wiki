@@ -36,7 +36,7 @@
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_Nim) [[Nim]] 
 ***
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_MineSweeper) [[MineSweeper]]
-* RushHour
+* [[RushHour]]
 * Complex
 * Tetris
 * C2048

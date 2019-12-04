@@ -29,7 +29,7 @@ Sometimes there is helpful information in the console.
 ***
 * [SevenSegment](https://christernilsson.github.io/p5Dojo2/ID_SevenSegment) 
 * [ColorCube](https://christernilsson.github.io/p5Dojo2/ID_ColorCube) 
-* Connect4
+* [Connect4](https://christernilsson.github.io/p5Dojo2/ID_Connect4)  
 * [GuessANumberHex](https://christernilsson.github.io/p5Dojo2/ID_GuessANumberHex) 
 * Mandelbrot
 * Nian

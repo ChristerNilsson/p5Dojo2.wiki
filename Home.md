@@ -23,8 +23,8 @@ Sometimes there is helpful information in the console.
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_Korg) [[Korg]]
 ***
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_Korsord) [[Korsord]]
-* [Run](https://christernilsson.github.io/p5Dojo2/ID_DifferenceEngine) (noCanvas()) [[DifferenceEngine]]
-* [Run](https://christernilsson.github.io/p5Dojo2/ID_RecurrenceEngine) (noCanvas()) [[RecurrenceEngine]]
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_DifferenceEngine) [[DifferenceEngine]]
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_RecurrenceEngine) [[RecurrenceEngine]]
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_OlympicRings) [[OlympicRings]]
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_Alphanumeric) [[Alphanumeric]]
 ***

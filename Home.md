@@ -38,7 +38,7 @@ Sometimes there is helpful information in the console.
 * [ColorPair](https://christernilsson.github.io/p5Dojo2/ID_ColorPair)  
 * [GameOfLife](https://christernilsson.github.io/p5Dojo2/ID_GameOfLife)  
 * [Snake](https://christernilsson.github.io/p5Dojo2/ID_Snake)  
-* [Braider](https://christernilsson.github.io/p5Dojo2/ID_Braider)  
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_Braider) [[Braider]] 
 * Reversi
 * Nim
 ***

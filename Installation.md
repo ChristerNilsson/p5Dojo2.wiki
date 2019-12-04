@@ -1,3 +1,5 @@
+Installation can be a challenge. Don't hesitate to ask!
+***
 * Install Visual Studio [Code](https://code.visualstudio.com/download)
 * Install [node.js](https://nodejs.org/en/download/)
 * npm install [coffeescript](https://www.npmjs.com/package/coffeescript)

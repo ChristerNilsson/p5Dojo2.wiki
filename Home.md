@@ -8,36 +8,36 @@ input (event) => console.log event.target.value
 ```
 Sometimes there is helpful information in the console.
 ***
-* [Counter](https://christernilsson.github.io/p5Dojo2/ID_Counter)
-* [Square](https://christernilsson.github.io/p5Dojo2/ID_Square)
-* [Moire](https://christernilsson.github.io/p5Dojo2/ID_Moire)
-* [RandomDice](https://christernilsson.github.io/p5Dojo2/ID_RandomDice)
-* [Girlang](https://christernilsson.github.io/p5Dojo2/ID_Girlang)
-* [GUI](https://christernilsson.github.io/p5Dojo2/ID_GUI)
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_Counter)  [[Counter]]
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_Square)  [[Square]]
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_Moire)  [[Moire]]
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_RandomDice)  [[RandomDice]]
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_Girlang) [[Girlang]]
+* [](https://christernilsson.github.io/p5Dojo2/ID_GUI)  [[GUI]]
 ***
-* [Stopwatch](https://christernilsson.github.io/p5Dojo2/ID_Stopwatch)
-* [OlympicRingPrep](https://christernilsson.github.io/p5Dojo2/ID_OlympicRingPrep)
-* [GuessANumber](https://christernilsson.github.io/p5Dojo2/ID_GuessANumber)
-* [Braid](https://christernilsson.github.io/p5Dojo2/ID_Braid)
-* [DavidStar](https://christernilsson.github.io/p5Dojo2/ID_DavidStar)
-* [Korg](https://christernilsson.github.io/p5Dojo2/ID_Korg)
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_Stopwatch)  [[Stopwatch]]
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_OlympicRingPrep) [[OlympicRingPrep]]
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_GuessANumber)  [[GuessANumber]]
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_Braid) [[Braid]]
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_DavidStar)  [[DavidStar]]
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_Korg) [[Korg]]
 ***
-* [Korsord](https://christernilsson.github.io/p5Dojo2/ID_Korsord) ([Dictionary](https://raw.githubusercontent.com/ChristerNilsson/p5Dojo2/master/ID_Korsord/ord4-9.js))
-* [DifferenceEngine](https://christernilsson.github.io/p5Dojo2/ID_DifferenceEngine) (noCanvas())
-* [RecurrenceEngine](https://christernilsson.github.io/p5Dojo2/ID_RecurrenceEngine) (noCanvas())
-* [OlympicRings](https://christernilsson.github.io/p5Dojo2/ID_OlympicRings) 
-* [Alphanumeric](https://christernilsson.github.io/p5Dojo2/ID_Alphanumeric) 
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_Korsord) ([Dictionary](https://raw.githubusercontent.com/ChristerNilsson/p5Dojo2/master/ID_Korsord/ord4-9.js)) [[Korsord]]
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_DifferenceEngine) (noCanvas()) [[DifferenceEngine]]
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_RecurrenceEngine) (noCanvas()) [[RecurrenceEngine]]
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_OlympicRings) [[OlympicRings]]
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_Alphanumeric) [[Alphanumeric]]
 ***
-* [SevenSegment](https://christernilsson.github.io/p5Dojo2/ID_SevenSegment) 
-* [ColorCube](https://christernilsson.github.io/p5Dojo2/ID_ColorCube) 
-* [Connect4](https://christernilsson.github.io/p5Dojo2/ID_Connect4)  
-* [GuessANumberHex](https://christernilsson.github.io/p5Dojo2/ID_GuessANumberHex) 
-* [Mandelbrot](https://christernilsson.github.io/p5Dojo2/ID_Mandelbrot)  
-* [Nian](https://christernilsson.github.io/p5Dojo2/ID_Nian)  
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_SevenSegment) [[SevenSegment]]
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_ColorCube) [[ColorCube]]
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_Connect4)  [[Connect4]]
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_GuessANumberHex)  [[GuessANumberHex]]
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_Mandelbrot)  [[Mandelbrot]]
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_Nian)  [[Nian]]
 ***
-* [ColorPair](https://christernilsson.github.io/p5Dojo2/ID_ColorPair)  
-* [GameOfLife](https://christernilsson.github.io/p5Dojo2/ID_GameOfLife)  
-* [Snake](https://christernilsson.github.io/p5Dojo2/ID_Snake)  
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_ColorPair)  [[ColorPair]]
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_GameOfLife)  [[GameOfLife]]
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_Snake)  [[Snake]]
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_Braider) [[Braider]] 
 * Reversi
 * Nim

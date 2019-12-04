@@ -31,6 +31,6 @@ Sometimes there is helpful information in the console.
 * [ColorCube](https://christernilsson.github.io/p5Dojo2/ID_ColorCube) 
 * [Connect4](https://christernilsson.github.io/p5Dojo2/ID_Connect4)  
 * [GuessANumberHex](https://christernilsson.github.io/p5Dojo2/ID_GuessANumberHex) 
-* Mandelbrot
+* [Mandelbrot](https://christernilsson.github.io/p5Dojo2/ID_Mandelbrot)  
 * Nian
 ***

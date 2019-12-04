@@ -1,11 +1,5 @@
 [[Installation]]
 
-### New functions:
-
-```
-button 'Click me!', (event) => console.log 'Click!'
-input (event) => console.log event.target.value
-```
 Sometimes there is helpful information in the console.
 ***
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_Counter)  [[Counter]]

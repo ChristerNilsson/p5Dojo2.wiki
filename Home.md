@@ -10,7 +10,7 @@
 ***
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_Stopwatch)  [[Stopwatch]]
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_OlympicRingPrep) [[OlympicRingPrep]]
-* [Run](https://christernilsson.github.io/p5Dojo2/ID_GuessANumber)  [[GuessANumber]]
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_GuessANumber)  [[Guess A Number]]
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_Braid) [[Braid]]
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_DavidStar)  [[DavidStar]]
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_Korg) [[Korg]]

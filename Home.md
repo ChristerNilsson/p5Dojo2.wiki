@@ -13,7 +13,7 @@ Sometimes there is helpful information in the console.
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_Moire)  [[Moire]]
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_RandomDice)  [[RandomDice]]
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_Girlang) [[Girlang]]
-* [](https://christernilsson.github.io/p5Dojo2/ID_GUI)  [[GUI]]
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_GUI)  [[GUI]]
 ***
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_Stopwatch)  [[Stopwatch]]
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_OlympicRingPrep) [[OlympicRingPrep]]

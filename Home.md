@@ -34,3 +34,16 @@ Sometimes there is helpful information in the console.
 * [Mandelbrot](https://christernilsson.github.io/p5Dojo2/ID_Mandelbrot)  
 * [Nian](https://christernilsson.github.io/p5Dojo2/ID_Nian)  
 ***
+
+* ColorPair : ID_ColorPair
+* GameOfLife : ID_GameOfLife
+* Snake : ID_Snake
+* Braider : ID_Braider
+* Reversi : ID_Reversi
+* Nim : ID_Nim
+* MineSweeper : ID_MineSweeper
+* RushHour : ID_RushHour
+* Complex : ID_Complex
+* Tetris : ID_Tetris
+* C2048 : ID_2048
+* Sokoban : ID_Sokoban

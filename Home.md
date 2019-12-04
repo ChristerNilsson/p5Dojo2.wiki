@@ -21,6 +21,7 @@ Sometimes there is helpful information in the console.
 * [Braid](https://christernilsson.github.io/p5Dojo2/ID_Braid)
 * [DavidStar](https://christernilsson.github.io/p5Dojo2/ID_DavidStar)
 * [Korg](https://christernilsson.github.io/p5Dojo2/ID_Korg)
+***
 * [Korsord](https://christernilsson.github.io/p5Dojo2/ID_Korsord) ([Dictionary](https://raw.githubusercontent.com/ChristerNilsson/p5Dojo2/master/ID_Korsord/ord4-9.js))
 * [DifferenceEngine](https://christernilsson.github.io/p5Dojo2/ID_DifferenceEngine) (noCanvas())
 * [RecurrenceEngine](https://christernilsson.github.io/p5Dojo2/ID_RecurrenceEngine) (noCanvas())
@@ -34,16 +35,17 @@ Sometimes there is helpful information in the console.
 * [Mandelbrot](https://christernilsson.github.io/p5Dojo2/ID_Mandelbrot)  
 * [Nian](https://christernilsson.github.io/p5Dojo2/ID_Nian)  
 ***
-
 * ColorPair : ID_ColorPair
 * GameOfLife : ID_GameOfLife
 * Snake : ID_Snake
 * Braider : ID_Braider
 * Reversi : ID_Reversi
 * Nim : ID_Nim
+***
 * MineSweeper : ID_MineSweeper
 * RushHour : ID_RushHour
 * Complex : ID_Complex
 * Tetris : ID_Tetris
 * C2048 : ID_2048
 * Sokoban : ID_Sokoban
+***

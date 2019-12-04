@@ -1,6 +1,5 @@
 [[Installation]]
 
-Sometimes there is helpful information in the console.
 ***
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_Counter)  [[Counter]]
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_Square)  [[Square]]

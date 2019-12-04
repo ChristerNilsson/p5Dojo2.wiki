@@ -33,7 +33,7 @@
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_Snake)  [[Snake]]
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_Braider) [[Braider]] 
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_Reversi) [[Reversi]] 
-* Nim [[Nim]]
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_Nim) [[Nim]] 
 ***
 * MineSweeper
 * RushHour

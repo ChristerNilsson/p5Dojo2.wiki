@@ -35,7 +35,7 @@ Sometimes there is helpful information in the console.
 * [Mandelbrot](https://christernilsson.github.io/p5Dojo2/ID_Mandelbrot)  
 * [Nian](https://christernilsson.github.io/p5Dojo2/ID_Nian)  
 ***
-* ColorPair
+* [ColorPair](https://christernilsson.github.io/p5Dojo2/ID_ColorPair)  
 * GameOfLife
 * Snake
 * Braider

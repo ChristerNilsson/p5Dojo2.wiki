@@ -1,1 +1,1 @@
-RushHour : "https://en.wikipedia.org/wiki/Rush_Hour_(board_game)"
+[Wikipedia](https://en.wikipedia.org/wiki/Rush_Hour_(board_game))

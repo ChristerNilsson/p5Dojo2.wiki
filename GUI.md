@@ -1,0 +1,1 @@
+You can reach the console with F12 or ctrl-shift-i

@@ -32,5 +32,5 @@ Sometimes there is helpful information in the console.
 * [Connect4](https://christernilsson.github.io/p5Dojo2/ID_Connect4)  
 * [GuessANumberHex](https://christernilsson.github.io/p5Dojo2/ID_GuessANumberHex) 
 * [Mandelbrot](https://christernilsson.github.io/p5Dojo2/ID_Mandelbrot)  
-* Nian
+* [Nian](https://christernilsson.github.io/p5Dojo2/ID_Nian)  
 ***

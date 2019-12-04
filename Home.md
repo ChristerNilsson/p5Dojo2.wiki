@@ -22,7 +22,7 @@ Sometimes there is helpful information in the console.
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_DavidStar)  [[DavidStar]]
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_Korg) [[Korg]]
 ***
-* [Run](https://christernilsson.github.io/p5Dojo2/ID_Korsord)(https://raw.githubusercontent.com/ChristerNilsson/p5Dojo2/master/ID_Korsord/ord4-9.js) [[Korsord]]
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_Korsord) [[Korsord]]
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_DifferenceEngine) (noCanvas()) [[DifferenceEngine]]
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_RecurrenceEngine) (noCanvas()) [[RecurrenceEngine]]
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_OlympicRings) [[OlympicRings]]

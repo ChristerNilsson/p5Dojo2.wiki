@@ -35,7 +35,7 @@
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_Reversi) [[Reversi]] 
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_Nim) [[Nim]] 
 ***
-* [[MineSweeper]]
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_MineSweeper) [[MineSweeper]]
 * RushHour
 * Complex
 * Tetris

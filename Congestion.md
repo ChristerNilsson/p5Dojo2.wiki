@@ -22,6 +22,10 @@ u v w x y z
 * vertical:         C=2 
                       D=3
 * problem:    Ad0sBwCoD569
+
+BBBD
+C  D
+CAAD
 ```
 ```
 A A . . . E

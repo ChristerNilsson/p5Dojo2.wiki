@@ -23,9 +23,9 @@ u v w x y z
                       D=3
 * problem:    Ad0sBwCoD569
 
-B B B D
-C     D
 C A A D
+C     D
+B B B D
 ```
 ```
 A A . . . E

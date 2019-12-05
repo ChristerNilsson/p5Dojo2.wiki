@@ -1,4 +1,4 @@
-* Enter [1,0] at the bottom
+* Enter [0,1] at the top.
 * Click on Forward
 * Now you see the sequence 1 2 3 4 5 ...
 ***

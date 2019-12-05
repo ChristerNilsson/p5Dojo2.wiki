@@ -1,5 +1,11 @@
 [Wikipedia](https://en.wikipedia.org/wiki/Rush_Hour_(board_game))
 
+* Try to get the red car (XX) out of the garage.
+* Click on the end of the car you want to move.
+* 40 problems are defined. 
+* You can move between the problems.
+* Try to minimize the number of operations.
+
 ### The 36 squares are numbered like this:
 ```
 0 1 2 3 4 5

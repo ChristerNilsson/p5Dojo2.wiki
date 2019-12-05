@@ -1,0 +1,1 @@
+[Star of David](https://www.google.com/search?q=star+of+david&sxsrf=ACYBGNTJkyhRdp-G4QQ3aIeL1aV4Z6yIrw:1575579399427&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiF96vTsp_mAhUqyKYKHReiDnwQ_AUoAXoECBMQAw&biw=1536&bih=876)

@@ -6,9 +6,9 @@
 ***
 * 1 2 3 4 5 6 ... All numbers
 * 2 4 6 8 10 ... Even numbers
-* 1 1 2 3 5 8 13 ... Fibonacci
 * 1 4 9 16 25 36 ... Quadratic
 * 6 13 27 55 111 ... Cubic
+* 1 1 2 3 5 8 13 ... Fibonacci
 * 1 2 6 24 120 720 ... Factorial (impossible)
 ***
 * [Recurrence](https://www.youtube.com/watch?v=II3HVCw_Yr8)

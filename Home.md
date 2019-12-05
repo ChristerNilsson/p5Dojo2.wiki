@@ -39,7 +39,7 @@
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_MineSweeper) [[MineSweeper]]
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_Congestion) [[Congestion]]
 * [Run](https://christernilsson.github.io/p5Dojo2/ID_Complex) [[Complex]]
-* Tetris
+* [Run](https://christernilsson.github.io/p5Dojo2/ID_Tetris) [[Tetris]]
 * C2048
 * Sokoban
 ***

@@ -15,22 +15,13 @@ u v w x y z
                   B=3
 * vertical:         C=2 
                       D=3
-* enter_cars: Ad0sBwCoD569
-               XAB C D EFG
-               ABC D E FG
+* problem:    Ad0sBwCoD569
 ```
 ```
-A A . . . G
-E . . F . G
-E X X F . G
-E . . F . .
+A A . . . E
+F . . G . E
+F X X G . E
+F . . G . .
 D . . . B B
 D . C C C .
 ```
-
-### Solutions
-* Vehicles are named in this order: XABCDEFGHIJKLMNOPQR
-* small littera: left/up
-* large littera: right/down
-
-* enter_move: bbbEEEAfdccGGXXXXX

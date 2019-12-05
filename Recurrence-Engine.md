@@ -16,5 +16,5 @@
 ***
 Keywords: bg fc sc sw range circle class if text textAlign for []
 ***
-* b0 = a0b0 + ... + a7b7
+* b0 = a0b0 + ... + a9b9
 ***

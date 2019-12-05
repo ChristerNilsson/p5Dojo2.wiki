@@ -3,7 +3,7 @@ bg fc sc sw range circle class if text textAlign for []
 * Enter [1,0] at the bottom
 * Click on Forward
 * Now you see the sequence 1 2 3 4 5 ...
-
+***
 * 1 2 3 4 5 ...
 * 2 4 6 8 10 ... Even numbers
 * 1 4 9 16 25 ... Squares

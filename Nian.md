@@ -1,6 +1,7 @@
 This program solves Nian in Svenska Dagbladet. Given 3x3 letters, try to find all words between four and nine letters, containing the middle character.
 
-Try to find the words by hand, before entering the letters to the program
+Try to find the words by hand, before entering the letters to the program.
+There are 54 words, amongst them `bark` and `karta`
 ```
 A A B
 I K K

@@ -1,4 +1,6 @@
-This program solves Nian in Svenska Dagbladet. Given 3x3 letters, try to find all words between four and nine letters, containing the middle character.
+* This program solves Nian in Svenska Dagbladet. 
+* Given 3x3 letters, try to find all words between four and nine letters.
+* The middle character is mandatory.
 
 * Try to find the words by hand, before entering the letters to the program.
   * Enter as `aabikkort`

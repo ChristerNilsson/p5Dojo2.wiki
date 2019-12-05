@@ -1,5 +1,3 @@
-bg fc sc sw range circle class if text textAlign for []
-
 * Enter [1,0] at the bottom
 * Click on Forward
 * Now you see the sequence 1 2 3 4 5 ...
@@ -20,3 +18,6 @@ bg fc sc sw range circle class if text textAlign for []
 * [Scheutz_2](https://en.wikipedia.org/wiki/Per_Georg_Scheutz)
 * [Scheutz_3](http://history-computer.com/Babbage/NextDifferentialEngines/Scheutz.html)
 * [Wiberg 1860](https://en.wikipedia.org/wiki/Martin_Wiberg)
+***
+Keywords: bg fc sc sw range circle class if text textAlign for []
+***

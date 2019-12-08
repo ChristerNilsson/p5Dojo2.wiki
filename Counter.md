@@ -1,4 +1,4 @@
-use mousePressed to handle clicks.
+Use buttons to handle clicks.
 
-Clicking on the upper half increases the counter.
-Clicking on the lower half decreases the counter.
+* One button increases the counter.
+* A second button decreases the counter.
